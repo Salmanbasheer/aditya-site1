@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permissions Portal - Aditya University</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; }
+        header { background: #003366; color: white; padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; }
+        .container { max-width: 600px; margin: 40px auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h2 { color: #003366; margin-top: 0; }
+        label { display: block; margin-top: 15px; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { margin-top: 20px; width: 100%; padding: 12px; background: #003366; color: white; border: none; font-size: 16px; font-weight: bold; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #002244; }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Aditya University - Permissions Portal</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About College</a>
+            <a href="joining.html">Apply for Joining</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Apply for Permission</h2>
+        <form action="applyPermission" method="post">
+            <label for="role">Applicant Role</label>
+            <select id="role" name="role" required>
+                <option value="Student">Student</option>
+                <option value="Faculty">Faculty</option>
+            </select>
+
+            <label for="applicantId">Roll Number / Employee ID</label>
+            <input type="text" id="applicantId" name="applicantId" placeholder="e.g., 22A91A0501 or FAC102" required>
+
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" required>
+
+            <label for="department">Department</label>
+            <select id="department" name="department" required>
+                <option value="CSE">CSE</option>
+                <option value="MCA">MCA</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="MECH">MECH</option>
+                <option value="CIVIL">CIVIL</option>
+            </select>
+
+            <label for="permissionType">Permission Type</label>
+            <select id="permissionType" name="permissionType" required>
+                <option value="Leave">Leave</option>
+                <option value="On-Duty (OD)">On-Duty (OD)</option>
+                <option value="Gate Pass">Gate Pass</option>
+                <option value="Event / Lab Access">Event / Lab Access</option>
+            </select>
+
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="reason">Reason</label>
+            <textarea id="reason" name="reason" rows="4" required></textarea>
+
+            <button type="submit">Submit Permission Request</button>
+        </form>
+    </div>
+</body>
+</html>

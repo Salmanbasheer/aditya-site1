@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for Joining - Aditya University</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; }
+        header { background: #003366; color: white; padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; }
+        .container { max-width: 650px; margin: 40px auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h2 { color: #003366; margin-top: 0; border-bottom: 2px solid #2e7d32; padding-bottom: 8px; }
+        label { display: block; margin-top: 14px; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { margin-top: 22px; width: 100%; padding: 13px; background: #2e7d32; color: white; border: none; font-size: 16px; font-weight: bold; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #1b5e20; }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Aditya University - Joining &amp; Admissions Portal</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About College</a>
+            <a href="permissions.html">Permissions</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Apply for Joining (Student Admission / Faculty Position)</h2>
+        <form action="applyJoining" method="post">
+            <label for="joiningType">Joining As</label>
+            <select id="joiningType" name="joiningType" required>
+                <option value="Student Admission">Student (New Admission)</option>
+                <option value="Faculty Recruitment">Faculty (Teaching / Lab Staff)</option>
+            </select>
+
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+            <label for="phone">Mobile Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+
+            <label for="program">Program / Department</label>
+            <select id="program" name="program" required>
+                <option value="B.Tech - CSE">B.Tech - CSE</option>
+                <option value="B.Tech - ECE">B.Tech - ECE</option>
+                <option value="B.Tech - EEE">B.Tech - EEE</option>
+                <option value="B.Tech - MECH">B.Tech - MECH</option>
+                <option value="B.Tech - CIVIL">B.Tech - CIVIL</option>
+                <option value="MCA (Master of Computer Applications)">MCA (Master of Computer Applications)</option>
+                <option value="MBA">MBA</option>
+            </select>
+
+            <label for="qualification">Highest Qualification &amp; Percentage / CGPA</label>
+            <input type="text" id="qualification" name="qualification" placeholder="e.g., Inter MPC - 92% or MCA - 8.5 CGPA" required>
+
+            <label for="preferredDate">Preferred Joining Date</label>
+            <input type="date" id="preferredDate" name="preferredDate" required>
+
+            <label for="notes">Additional Details (Entrance Rank / Experience)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="e.g., EAPCET/ICET Rank or Teaching Experience"></textarea>
+
+            <button type="submit">Submit Joining Application</button>
+        </form>
+    </div>
+</body>
+</html>
